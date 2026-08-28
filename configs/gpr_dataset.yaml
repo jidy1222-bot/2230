@@ -1,0 +1,12 @@
+path: datasets/gpr_defects
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: cavity
+  1: delamination
+  2: non_compact
+  3: lining_thickness_insufficient
+  4: cover_thickness_insufficient
+

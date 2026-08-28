@@ -1,0 +1,23 @@
+models:
+  baseline: yolo11n.pt
+  improved: configs/models/yolo11n-p2-ema.yaml
+
+training:
+  data: configs/gpr_dataset.yaml
+  epochs: 200
+  imgsz: 640
+  batch: 16
+  device: 0
+  workers: 8
+  seed: 42
+
+radar:
+  # 必须按设备记录或现场标定修改；这里不提供虚构默认值。
+  time_window_ns: null
+  velocity_m_per_ns: null
+
+thresholds:
+  # 按项目设计资料和围岩等级填写，单位 m。
+  lining_design_m: {}
+  cover_design_m: null
+
